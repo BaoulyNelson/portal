@@ -1,0 +1,888 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Programmes Départementaux - FASCH | Faculté des Sciences Humaines</title>
+    <meta name="description" content="Explorez nos programmes d'excellence en Psychologie, Sociologie, Travail Social et Communication. Découvrez votre parcours académique à FASCH." />
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="manifest" href="../manifest.json" />
+    <meta name="theme-color" content="#1E3A8A" />
+<script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Ffaschport5271back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.8"></script>
+</head>
+<body class="bg-background">
+    <!-- Navigation Header -->
+    <header class="bg-white shadow-soft sticky top-0 z-50">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <svg class="h-10 w-10 text-primary" viewBox="0 0 40 40" fill="currentColor">
+                            <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="2" fill="none"/>
+                            <path d="M12 16h16M12 20h12M12 24h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <circle cx="20" cy="12" r="2" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <div class="ml-3">
+                        <h1 class="text-xl font-crimson font-bold text-primary">FASCH</h1>
+                        <p class="text-xs text-gray-600">Sciences Humaines</p>
+                    </div>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="homepage_academic_institution.html" class="text-gray-700 hover:text-primary px-3 py-2 rounded-md text-sm transition-colors">Accueil</a>
+                        <a href="department_programs.html" class="text-primary font-semibold px-3 py-2 rounded-md text-sm">Départements</a>
+                        <a href="research_publications_hub.html" class="text-gray-700 hover:text-primary px-3 py-2 rounded-md text-sm transition-colors">Recherche</a>
+                        <a href="admissions_center.html" class="text-gray-700 hover:text-primary px-3 py-2 rounded-md text-sm transition-colors">Admissions</a>
+                    </div>
+                </div>
+
+                <!-- Language Switcher & Quick Access -->
+                <div class="flex items-center space-x-4">
+                    <div class="hidden sm:flex items-center space-x-2">
+                        <button class="text-sm text-primary font-semibold">FR</button>
+                        <span class="text-gray-400">|</span>
+                        <button class="text-sm text-gray-600 hover:text-primary">KR</button>
+                    </div>
+                    <div class="flex items-center space-x-2">
+                        <a href="student_portal_dashboard.html" class="btn-primary text-sm px-4 py-2">Portail Étudiant</a>
+                        <a href="faculty_workspace.html" class="text-primary hover:text-primary-700 text-sm font-medium">Faculté</a>
+                    </div>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button type="button" class="text-gray-700 hover:text-primary focus:outline-none focus:text-primary" onclick="toggleMobileMenu()">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Navigation Menu -->
+            <div id="mobile-menu" class="md:hidden hidden">
+                <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-gray-50 rounded-lg mt-2">
+                    <a href="homepage_academic_institution.html" class="text-gray-700 hover:text-primary block px-3 py-2 rounded-md text-base">Accueil</a>
+                    <a href="department_programs.html" class="text-primary font-semibold block px-3 py-2 rounded-md text-base">Départements</a>
+                    <a href="research_publications_hub.html" class="text-gray-700 hover:text-primary block px-3 py-2 rounded-md text-base">Recherche</a>
+                    <a href="admissions_center.html" class="text-gray-700 hover:text-primary block px-3 py-2 rounded-md text-base">Admissions</a>
+                    <div class="border-t border-gray-200 pt-2 mt-2">
+                        <a href="student_portal_dashboard.html" class="btn-primary block text-center mx-3 mb-2">Portail Étudiant</a>
+                        <a href="faculty_workspace.html" class="text-primary hover:text-primary-700 block px-3 py-2 text-center font-medium">Espace Faculté</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section with Department Selector -->
+    <section class="relative bg-gradient-to-br from-primary-900 via-primary-800 to-primary-700 text-white overflow-hidden">
+        <div class="absolute inset-0 bg-black opacity-20"></div>
+        <div class="absolute inset-0">
+            <img id="dept-hero-bg" src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?q=80&w=2940&auto=format&fit=crop" alt="Psychologie - Laboratoire" class="w-full h-full object-cover transition-opacity duration-1000" onerror="this.src='https://images.pexels.com/photos/8923962/pexels-photo-8923962.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+        </div>
+        
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28">
+            <div class="text-center mb-12">
+                <h1 class="text-4xl md:text-6xl font-playfair font-bold mb-6 text-balance">
+                    Explorez Nos Programmes d'Excellence
+                </h1>
+                <p class="text-xl md:text-2xl mb-8 text-blue-100 max-w-3xl mx-auto">
+                    Quatre départements, une mission : former les leaders des sciences humaines en Haïti
+                </p>
+            </div>
+
+            <!-- Department Quick Navigation -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto">
+                <button onclick="showDepartment('psychology')" class="dept-nav-btn active bg-white bg-opacity-20 backdrop-blur-sm border border-white border-opacity-30 rounded-lg p-4 text-center hover:bg-opacity-30 transition-all duration-300">
+                    <div class="text-2xl mb-2">🧠</div>
+                    <div class="font-semibold">Psychologie</div>
+                    <div class="text-sm opacity-90">Comprendre l'esprit</div>
+                </button>
+                <button onclick="showDepartment('sociology')" class="dept-nav-btn bg-white bg-opacity-20 backdrop-blur-sm border border-white border-opacity-30 rounded-lg p-4 text-center hover:bg-opacity-30 transition-all duration-300">
+                    <div class="text-2xl mb-2">🏛️</div>
+                    <div class="font-semibold">Sociologie</div>
+                    <div class="text-sm opacity-90">Analyser la société</div>
+                </button>
+                <button onclick="showDepartment('social-work')" class="dept-nav-btn bg-white bg-opacity-20 backdrop-blur-sm border border-white border-opacity-30 rounded-lg p-4 text-center hover:bg-opacity-30 transition-all duration-300">
+                    <div class="text-2xl mb-2">🤝</div>
+                    <div class="font-semibold">Travail Social</div>
+                    <div class="text-sm opacity-90">Servir la communauté</div>
+                </button>
+                <button onclick="showDepartment('communication')" class="dept-nav-btn bg-white bg-opacity-20 backdrop-blur-sm border border-white border-opacity-30 rounded-lg p-4 text-center hover:bg-opacity-30 transition-all duration-300">
+                    <div class="text-2xl mb-2">📢</div>
+                    <div class="font-semibold">Communication</div>
+                    <div class="text-sm opacity-90">Maîtriser les médias</div>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Department Content Sections -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        
+        <!-- Psychology Department -->
+        <div id="psychology-content" class="department-content">
+            <div class="grid lg:grid-cols-3 gap-12 mb-16">
+                <!-- Program Overview -->
+                <div class="lg:col-span-2">
+                    <div class="mb-8">
+                        <h2 class="text-3xl md:text-4xl font-crimson font-bold text-primary mb-4">
+                            Département de Psychologie
+                        </h2>
+                        <p class="text-lg text-gray-600 mb-6">
+                            Notre programme de psychologie forme des professionnels capables de comprendre et d'intervenir sur les défis psychologiques spécifiques à la société haïtienne, alliant théories internationales et pratiques culturellement adaptées.
+                        </p>
+                        <div class="flex flex-wrap gap-3 mb-6">
+                            <span class="bg-primary-100 text-primary px-3 py-1 rounded-full text-sm font-semibold">Psychologie Clinique</span>
+                            <span class="bg-primary-100 text-primary px-3 py-1 rounded-full text-sm font-semibold">Psychologie Sociale</span>
+                            <span class="bg-primary-100 text-primary px-3 py-1 rounded-full text-sm font-semibold">Psychologie du Développement</span>
+                            <span class="bg-primary-100 text-primary px-3 py-1 rounded-full text-sm font-semibold">Neuropsychologie</span>
+                        </div>
+                    </div>
+
+                    <!-- Interactive Course Flow -->
+                    <div class="bg-white rounded-xl shadow-soft p-6 mb-8">
+                        <h3 class="text-xl font-crimson font-bold text-primary mb-4">Parcours Académique Interactif</h3>
+                        <div class="space-y-4">
+                            <div class="course-year" data-year="1">
+                                <div class="flex items-center justify-between p-4 bg-primary-50 rounded-lg cursor-pointer" onclick="toggleYear(1)">
+                                    <div>
+                                        <h4 class="font-semibold text-primary">Première Année - Fondements</h4>
+                                        <p class="text-sm text-gray-600">Introduction aux concepts de base</p>
+                                    </div>
+                                    <svg class="w-5 h-5 text-primary transform transition-transform year-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                                    </svg>
+                                </div>
+                                <div class="year-content hidden mt-2 ml-4 space-y-2">
+                                    <div class="flex items-center space-x-3 p-3 bg-gray-50 rounded-lg">
+                                        <div class="w-2 h-2 bg-primary rounded-full"></div>
+                                        <span class="text-sm">Introduction à la Psychologie Générale</span>
+                                    </div>
+                                    <div class="flex items-center space-x-3 p-3 bg-gray-50 rounded-lg">
+                                        <div class="w-2 h-2 bg-primary rounded-full"></div>
+                                        <span class="text-sm">Statistiques et Méthodologie de Recherche</span>
+                                    </div>
+                                    <div class="flex items-center space-x-3 p-3 bg-gray-50 rounded-lg">
+                                        <div class="w-2 h-2 bg-primary rounded-full"></div>
+                                        <span class="text-sm">Biologie et Neuroanatomie</span>
+                                    </div>
+                                    <div class="flex items-center space-x-3 p-3 bg-gray-50 rounded-lg">
+                                        <div class="w-2 h-2 bg-primary rounded-full"></div>
+                                        <span class="text-sm">Histoire de la Psychologie</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="course-year" data-year="2">
+                                <div class="flex items-center justify-between p-4 bg-secondary-50 rounded-lg cursor-pointer" onclick="toggleYear(2)">
+                                    <div>
+                                        <h4 class="font-semibold text-secondary">Deuxième Année - Spécialisation</h4>
+                                        <p class="text-sm text-gray-600">Approfondissement des domaines clés</p>
+                                    </div>
+                                    <svg class="w-5 h-5 text-secondary transform transition-transform year-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                                    </svg>
+                                </div>
+                                <div class="year-content hidden mt-2 ml-4 space-y-2">
+                                    <div class="flex items-center space-x-3 p-3 bg-gray-50 rounded-lg">
+                                        <div class="w-2 h-2 bg-secondary rounded-full"></div>
+                                        <span class="text-sm">Psychologie Clinique et Psychopathologie</span>
+                                    </div>
+                                    <div class="flex items-center space-x-3 p-3 bg-gray-50 rounded-lg">
+                                        <div class="w-2 h-2 bg-secondary rounded-full"></div>
+                                        <span class="text-sm">Psychologie Sociale et Culturelle</span>
+                                    </div>
+                                    <div class="flex items-center space-x-3 p-3 bg-gray-50 rounded-lg">
+                                        <div class="w-2 h-2 bg-secondary rounded-full"></div>
+                                        <span class="text-sm">Tests et Évaluations Psychologiques</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="course-year" data-year="3">
+                                <div class="flex items-center justify-between p-4 bg-success-50 rounded-lg cursor-pointer" onclick="toggleYear(3)">
+                                    <div>
+                                        <h4 class="font-semibold text-success">Troisième Année - Pratique</h4>
+                                        <p class="text-sm text-gray-600">Stages et applications pratiques</p>
+                                    </div>
+                                    <svg class="w-5 h-5 text-success transform transition-transform year-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                                    </svg>
+                                </div>
+                                <div class="year-content hidden mt-2 ml-4 space-y-2">
+                                    <div class="flex items-center space-x-3 p-3 bg-gray-50 rounded-lg">
+                                        <div class="w-2 h-2 bg-success rounded-full"></div>
+                                        <span class="text-sm">Stage Clinique Supervisé</span>
+                                    </div>
+                                    <div class="flex items-center space-x-3 p-3 bg-gray-50 rounded-lg">
+                                        <div class="w-2 h-2 bg-success rounded-full"></div>
+                                        <span class="text-sm">Thérapies et Interventions</span>
+                                    </div>
+                                    <div class="flex items-center space-x-3 p-3 bg-gray-50 rounded-lg">
+                                        <div class="w-2 h-2 bg-success rounded-full"></div>
+                                        <span class="text-sm">Projet de Recherche Final</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Info Sidebar -->
+                <div class="space-y-6">
+                    <!-- Admission Requirements -->
+                    <div class="bg-white rounded-xl shadow-soft p-6">
+                        <h3 class="text-lg font-crimson font-bold text-primary mb-4">Conditions d'Admission</h3>
+                        <ul class="space-y-3 text-sm">
+                            <li class="flex items-start space-x-2">
+                                <svg class="w-4 h-4 text-success mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span>Baccalauréat ou équivalent</span>
+                            </li>
+                            <li class="flex items-start space-x-2">
+                                <svg class="w-4 h-4 text-success mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span>Test d'aptitude psychologique</span>
+                            </li>
+                            <li class="flex items-start space-x-2">
+                                <svg class="w-4 h-4 text-success mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span>Entretien de motivation</span>
+                            </li>
+                            <li class="flex items-start space-x-2">
+                                <svg class="w-4 h-4 text-success mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span>Dossier académique complet</span>
+                            </li>
+                        </ul>
+                        <a href="admissions_center.html" class="btn-primary w-full mt-4 text-center block">Postuler Maintenant</a>
+                    </div>
+
+                    <!-- Key Statistics -->
+                    <div class="bg-primary-50 rounded-xl p-6">
+                        <h3 class="text-lg font-crimson font-bold text-primary mb-4">Statistiques Clés</h3>
+                        <div class="space-y-4">
+                            <div class="text-center">
+                                <div class="text-2xl font-bold text-primary">847</div>
+                                <div class="text-sm text-gray-600">Étudiants Actifs</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-2xl font-bold text-secondary">96%</div>
+                                <div class="text-sm text-gray-600">Taux de Réussite</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-2xl font-bold text-success">89%</div>
+                                <div class="text-sm text-gray-600">Insertion Professionnelle</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Application Deadline -->
+                    <div class="bg-accent-50 border border-accent-200 rounded-xl p-6">
+                        <h3 class="text-lg font-crimson font-bold text-accent mb-2">Date Limite</h3>
+                        <p class="text-sm text-gray-700 mb-3">Inscriptions pour 2026</p>
+                        <div class="text-xl font-bold text-accent">15 Mars 2026</div>
+                        <p class="text-xs text-gray-600 mt-2">Places limitées - Inscrivez-vous tôt</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Faculty Expertise -->
+            <div class="mb-16">
+                <h3 class="text-2xl font-crimson font-bold text-primary mb-8 text-center">Notre Corps Professoral</h3>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="text-center group">
+                        <div class="relative mb-4">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=2787&auto=format&fit=crop" alt="Dr. Jean-Claude Moïse" class="w-24 h-24 rounded-full mx-auto object-cover shadow-medium group-hover:shadow-large transition-shadow duration-300" onerror="this.src='https://images.pexels.com/photos/2182970/pexels-photo-2182970.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                        </div>
+                        <h4 class="font-crimson font-bold text-primary mb-1">Dr. Jean-Claude Moïse</h4>
+                        <p class="text-sm text-secondary font-semibold mb-2">Directeur du Département</p>
+                        <p class="text-xs text-gray-600 mb-3">Spécialiste en traumatisme post-catastrophe et résilience communautaire</p>
+                        <div class="flex flex-wrap justify-center gap-1">
+                            <span class="bg-primary-100 text-primary px-2 py-1 rounded text-xs">Psychologie Clinique</span>
+                            <span class="bg-primary-100 text-primary px-2 py-1 rounded text-xs">Traumatisme</span>
+                        </div>
+                    </div>
+
+                    <div class="text-center group">
+                        <div class="relative mb-4">
+                            <img src="https://images.unsplash.com/photo-1494790108755-2616c9c1e4d3?q=80&w=2787&auto=format&fit=crop" alt="Prof. Marie-Solange Hyppolite" class="w-24 h-24 rounded-full mx-auto object-cover shadow-medium group-hover:shadow-large transition-shadow duration-300" onerror="this.src='https://images.pixabay.com/photo/2017/05/25/22/05/woman-2343357_1280.jpg'; this.onerror=null;" />
+                        </div>
+                        <h4 class="font-crimson font-bold text-primary mb-1">Prof. Marie-Solange Hyppolite</h4>
+                        <p class="text-sm text-secondary font-semibold mb-2">Psychologie du Développement</p>
+                        <p class="text-xs text-gray-600 mb-3">Experte en développement de l'enfant dans le contexte haïtien</p>
+                        <div class="flex flex-wrap justify-center gap-1">
+                            <span class="bg-primary-100 text-primary px-2 py-1 rounded text-xs">Développement</span>
+                            <span class="bg-primary-100 text-primary px-2 py-1 rounded text-xs">Enfance</span>
+                        </div>
+                    </div>
+
+                    <div class="text-center group">
+                        <div class="relative mb-4">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=2940&auto=format&fit=crop" alt="Dr. Frantz Voltaire" class="w-24 h-24 rounded-full mx-auto object-cover shadow-medium group-hover:shadow-large transition-shadow duration-300" onerror="this.src='https://images.pexels.com/photos/1222271/pexels-photo-1222271.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                        </div>
+                        <h4 class="font-crimson font-bold text-primary mb-1">Dr. Frantz Voltaire</h4>
+                        <p class="text-sm text-secondary font-semibold mb-2">Neuropsychologie</p>
+                        <p class="text-xs text-gray-600 mb-3">Recherche sur les troubles cognitifs et la réhabilitation neurologique</p>
+                        <div class="flex flex-wrap justify-center gap-1">
+                            <span class="bg-primary-100 text-primary px-2 py-1 rounded text-xs">Neuropsychologie</span>
+                            <span class="bg-primary-100 text-primary px-2 py-1 rounded text-xs">Cognition</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Career Pathways -->
+            <div class="mb-16">
+                <h3 class="text-2xl font-crimson font-bold text-primary mb-8 text-center">Débouchés Professionnels</h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="bg-white rounded-xl shadow-soft p-6 text-center hover:shadow-medium transition-shadow duration-300">
+                        <div class="w-16 h-16 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                            </svg>
+                        </div>
+                        <h4 class="font-crimson font-bold text-primary mb-2">Psychologue Clinicien</h4>
+                        <p class="text-sm text-gray-600 mb-3">Thérapie individuelle et de groupe</p>
+                        <div class="text-sm font-semibold text-secondary">45,000 - 85,000 HTG/mois</div>
+                    </div>
+
+                    <div class="bg-white rounded-xl shadow-soft p-6 text-center hover:shadow-medium transition-shadow duration-300">
+                        <div class="w-16 h-16 bg-secondary-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-8 h-8 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
+                            </svg>
+                        </div>
+                        <h4 class="font-crimson font-bold text-primary mb-2">Psychologue Scolaire</h4>
+                        <p class="text-sm text-gray-600 mb-3">Accompagnement éducatif</p>
+                        <div class="text-sm font-semibold text-secondary">38,000 - 65,000 HTG/mois</div>
+                    </div>
+
+                    <div class="bg-white rounded-xl shadow-soft p-6 text-center hover:shadow-medium transition-shadow duration-300">
+                        <div class="w-16 h-16 bg-success-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-8 h-8 text-success" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                            </svg>
+                        </div>
+                        <h4 class="font-crimson font-bold text-primary mb-2">Chercheur</h4>
+                        <p class="text-sm text-gray-600 mb-3">Recherche académique et appliquée</p>
+                        <div class="text-sm font-semibold text-secondary">42,000 - 95,000 HTG/mois</div>
+                    </div>
+
+                    <div class="bg-white rounded-xl shadow-soft p-6 text-center hover:shadow-medium transition-shadow duration-300">
+                        <div class="w-16 h-16 bg-accent-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-8 h-8 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
+                            </svg>
+                        </div>
+                        <h4 class="font-crimson font-bold text-primary mb-2">Consultant RH</h4>
+                        <p class="text-sm text-gray-600 mb-3">Ressources humaines et formation</p>
+                        <div class="text-sm font-semibold text-secondary">50,000 - 120,000 HTG/mois</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Student Testimonials -->
+            <div class="bg-primary-50 rounded-xl p-8 mb-16">
+                <h3 class="text-2xl font-crimson font-bold text-primary mb-8 text-center">Témoignages d'Étudiants</h3>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="bg-white rounded-lg p-6">
+                        <div class="flex items-start space-x-4">
+                            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=2761&auto=format&fit=crop" alt="Marie-Claire Augustin" class="w-12 h-12 rounded-full object-cover flex-shrink-0" onerror="this.src='https://images.pexels.com/photos/415829/pexels-photo-415829.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                            <div>
+                                <p class="text-gray-700 mb-3 italic text-sm">
+                                    "Le programme m'a donné les outils théoriques et pratiques pour comprendre les défis psychologiques uniques de notre société. Les stages m'ont préparée à ma carrière."
+                                </p>
+                                <div>
+                                    <div class="font-semibold text-primary text-sm">Marie-Claire Augustin</div>
+                                    <div class="text-xs text-gray-600">Étudiante en 3ème année</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-lg p-6">
+                        <div class="flex items-start space-x-4">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=2787&auto=format&fit=crop" alt="Jean-Baptiste Morin" class="w-12 h-12 rounded-full object-cover flex-shrink-0" onerror="this.src='https://images.pixabay.com/photo/2016/11/21/12/42/beard-1845166_1280.jpg'; this.onerror=null;" />
+                            <div>
+                                <p class="text-gray-700 mb-3 italic text-sm">
+                                    "L'approche culturellement adaptée de FASCH m'a permis de mieux comprendre comment appliquer la psychologie dans le contexte haïtien."
+                                </p>
+                                <div>
+                                    <div class="font-semibold text-primary text-sm">Jean-Baptiste Morin</div>
+                                    <div class="text-xs text-gray-600">Diplômé 2024, Psychologue Clinicien</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sociology Department (Hidden by default) -->
+        <div id="sociology-content" class="department-content hidden">
+            <div class="grid lg:grid-cols-3 gap-12 mb-16">
+                <div class="lg:col-span-2">
+                    <div class="mb-8">
+                        <h2 class="text-3xl md:text-4xl font-crimson font-bold text-primary mb-4">
+                            Département de Sociologie
+                        </h2>
+                        <p class="text-lg text-gray-600 mb-6">
+                            Notre programme de sociologie forme des analystes sociaux capables de comprendre et d'expliquer les dynamiques complexes de la société haïtienne contemporaine, en alliant méthodes de recherche rigoureuses et engagement communautaire.
+                        </p>
+                        <div class="flex flex-wrap gap-3 mb-6">
+                            <span class="bg-secondary-100 text-secondary px-3 py-1 rounded-full text-sm font-semibold">Sociologie Urbaine</span>
+                            <span class="bg-secondary-100 text-secondary px-3 py-1 rounded-full text-sm font-semibold">Sociologie Rurale</span>
+                            <span class="bg-secondary-100 text-secondary px-3 py-1 rounded-full text-sm font-semibold">Anthropologie Culturelle</span>
+                            <span class="bg-secondary-100 text-secondary px-3 py-1 rounded-full text-sm font-semibold">Développement Social</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-xl shadow-soft p-6 mb-8">
+                        <h3 class="text-xl font-crimson font-bold text-primary mb-4">Parcours de Formation</h3>
+                        <div class="space-y-6">
+                            <div class="flex items-start space-x-4">
+                                <div class="w-8 h-8 bg-secondary rounded-full flex items-center justify-center flex-shrink-0">
+                                    <span class="text-white font-bold text-sm">1</span>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-secondary mb-1">Fondements Théoriques</h4>
+                                    <p class="text-sm text-gray-600">Introduction aux grands courants sociologiques et aux méthodes de recherche sociale</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-4">
+                                <div class="w-8 h-8 bg-secondary rounded-full flex items-center justify-center flex-shrink-0">
+                                    <span class="text-white font-bold text-sm">2</span>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-secondary mb-1">Recherche Appliquée</h4>
+                                    <p class="text-sm text-gray-600">Projets de terrain dans les communautés urbaines et rurales d'Haïti</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-4">
+                                <div class="w-8 h-8 bg-secondary rounded-full flex items-center justify-center flex-shrink-0">
+                                    <span class="text-white font-bold text-sm">3</span>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-secondary mb-1">Spécialisation</h4>
+                                    <p class="text-sm text-gray-600">Choix d'une concentration en développement, genre, migration ou politique sociale</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="space-y-6">
+                    <div class="bg-white rounded-xl shadow-soft p-6">
+                        <h3 class="text-lg font-crimson font-bold text-primary mb-4">Projets de Recherche Actifs</h3>
+                        <ul class="space-y-3 text-sm">
+                            <li class="flex items-start space-x-2">
+                                <div class="w-2 h-2 bg-secondary rounded-full mt-2 flex-shrink-0"></div>
+                                <span>Migration interne post-séisme</span>
+                            </li>
+                            <li class="flex items-start space-x-2">
+                                <div class="w-2 h-2 bg-secondary rounded-full mt-2 flex-shrink-0"></div>
+                                <span>Dynamiques familiales urbaines</span>
+                            </li>
+                            <li class="flex items-start space-x-2">
+                                <div class="w-2 h-2 bg-secondary rounded-full mt-2 flex-shrink-0"></div>
+                                <span>Économie informelle et réseaux sociaux</span>
+                            </li>
+                            <li class="flex items-start space-x-2">
+                                <div class="w-2 h-2 bg-secondary rounded-full mt-2 flex-shrink-0"></div>
+                                <span>Genre et participation politique</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-secondary-50 rounded-xl p-6">
+                        <h3 class="text-lg font-crimson font-bold text-secondary mb-4">Partenariats</h3>
+                        <div class="space-y-3 text-sm">
+                            <div>
+                                <div class="font-semibold text-secondary">IHSI</div>
+                                <div class="text-gray-600">Institut Haïtien de Statistique</div>
+                            </div>
+                            <div>
+                                <div class="font-semibold text-secondary">PNUD Haïti</div>
+                                <div class="text-gray-600">Programme des Nations Unies</div>
+                            </div>
+                            <div>
+                                <div class="font-semibold text-secondary">FOKAL</div>
+                                <div class="text-gray-600">Fondation Connaissance et Liberté</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Social Work Department (Hidden by default) -->
+        <div id="social-work-content" class="department-content hidden">
+            <div class="grid lg:grid-cols-3 gap-12 mb-16">
+                <div class="lg:col-span-2">
+                    <div class="mb-8">
+                        <h2 class="text-3xl md:text-4xl font-crimson font-bold text-primary mb-4">
+                            Département de Travail Social
+                        </h2>
+                        <p class="text-lg text-gray-600 mb-6">
+                            Notre programme de travail social forme des professionnels de l'intervention sociale capables de répondre aux défis sociaux complexes d'Haïti, en combinant théories de l'intervention et pratiques communautaires innovantes.
+                        </p>
+                        <div class="flex flex-wrap gap-3 mb-6">
+                            <span class="bg-success-100 text-success px-3 py-1 rounded-full text-sm font-semibold">Intervention Communautaire</span>
+                            <span class="bg-success-100 text-success px-3 py-1 rounded-full text-sm font-semibold">Travail Social Clinique</span>
+                            <span class="bg-success-100 text-success px-3 py-1 rounded-full text-sm font-semibold">Développement Social</span>
+                            <span class="bg-success-100 text-success px-3 py-1 rounded-full text-sm font-semibold">Aide Humanitaire</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-xl shadow-soft p-6 mb-8">
+                        <h3 class="text-xl font-crimson font-bold text-primary mb-4">Stages Pratiques</h3>
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div class="bg-success-50 p-4 rounded-lg">
+                                <h4 class="font-semibold text-success mb-2">Stage Communautaire</h4>
+                                <p class="text-sm text-gray-600">400 heures dans les quartiers populaires de Port-au-Prince</p>
+                            </div>
+                            <div class="bg-success-50 p-4 rounded-lg">
+                                <h4 class="font-semibold text-success mb-2">Stage Institutionnel</h4>
+                                <p class="text-sm text-gray-600">300 heures dans les ONG et services sociaux</p>
+                            </div>
+                            <div class="bg-success-50 p-4 rounded-lg">
+                                <h4 class="font-semibold text-success mb-2">Stage International</h4>
+                                <p class="text-sm text-gray-600">Opportunités en République Dominicaine et Canada</p>
+                            </div>
+                            <div class="bg-success-50 p-4 rounded-lg">
+                                <h4 class="font-semibold text-success mb-2">Projet Final</h4>
+                                <p class="text-sm text-gray-600">Intervention sociale documentée et évaluée</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="space-y-6">
+                    <div class="bg-white rounded-xl shadow-soft p-6">
+                        <h3 class="text-lg font-crimson font-bold text-primary mb-4">Domaines d'Intervention</h3>
+                        <div class="space-y-3">
+                            <div class="flex items-center space-x-3">
+                                <div class="w-3 h-3 bg-success rounded-full"></div>
+                                <span class="text-sm">Protection de l'enfance</span>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <div class="w-3 h-3 bg-success rounded-full"></div>
+                                <span class="text-sm">Santé communautaire</span>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <div class="w-3 h-3 bg-success rounded-full"></div>
+                                <span class="text-sm">Développement rural</span>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <div class="w-3 h-3 bg-success rounded-full"></div>
+                                <span class="text-sm">Gestion des catastrophes</span>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <div class="w-3 h-3 bg-success rounded-full"></div>
+                                <span class="text-sm">Réinsertion sociale</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-success-50 rounded-xl p-6">
+                        <h3 class="text-lg font-crimson font-bold text-success mb-4">Certification</h3>
+                        <p class="text-sm text-gray-700 mb-3">
+                            Diplôme reconnu par l'Association Haïtienne des Travailleurs Sociaux (AHTS)
+                        </p>
+                        <div class="text-xs text-gray-600">
+                            Possibilité de certification internationale avec nos partenaires canadiens
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Communication Department (Hidden by default) -->
+        <div id="communication-content" class="department-content hidden">
+            <div class="grid lg:grid-cols-3 gap-12 mb-16">
+                <div class="lg:col-span-2">
+                    <div class="mb-8">
+                        <h2 class="text-3xl md:text-4xl font-crimson font-bold text-primary mb-4">
+                            Département de Communication
+                        </h2>
+                        <p class="text-lg text-gray-600 mb-6">
+                            Notre programme de communication forme des professionnels des médias et de la communication adaptés aux réalités du paysage médiatique haïtien, alliant techniques traditionnelles et innovations numériques.
+                        </p>
+                        <div class="flex flex-wrap gap-3 mb-6">
+                            <span class="bg-accent-100 text-accent px-3 py-1 rounded-full text-sm font-semibold">Journalisme</span>
+                            <span class="bg-accent-100 text-accent px-3 py-1 rounded-full text-sm font-semibold">Relations Publiques</span>
+                            <span class="bg-accent-100 text-accent px-3 py-1 rounded-full text-sm font-semibold">Communication Digitale</span>
+                            <span class="bg-accent-100 text-accent px-3 py-1 rounded-full text-sm font-semibold">Production Audiovisuelle</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-xl shadow-soft p-6 mb-8">
+                        <h3 class="text-xl font-crimson font-bold text-primary mb-4">Équipements Professionnels</h3>
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <h4 class="font-semibold text-accent mb-2">Studio Radio</h4>
+                                <ul class="text-sm text-gray-600 space-y-1">
+                                    <li>• Console de mixage professionnelle</li>
+                                    <li>• Cabines d'enregistrement insonorisées</li>
+                                    <li>• Logiciels de production audio</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-accent mb-2">Studio TV</h4>
+                                <ul class="text-sm text-gray-600 space-y-1">
+                                    <li>• Caméras HD professionnelles</li>
+                                    <li>• Éclairage studio complet</li>
+                                    <li>• Régie de production vidéo</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-accent mb-2">Laboratoire Digital</h4>
+                                <ul class="text-sm text-gray-600 space-y-1">
+                                    <li>• Suite Adobe Creative complète</li>
+                                    <li>• Stations de montage vidéo</li>
+                                    <li>• Équipement de streaming</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-accent mb-2">Salle de Presse</h4>
+                                <ul class="text-sm text-gray-600 space-y-1">
+                                    <li>• Accès aux agences de presse</li>
+                                    <li>• Outils de veille médiatique</li>
+                                    <li>• Espace de rédaction collaborative</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="space-y-6">
+                    <div class="bg-white rounded-xl shadow-soft p-6">
+                        <h3 class="text-lg font-crimson font-bold text-primary mb-4">Médias Partenaires</h3>
+                        <div class="space-y-3 text-sm">
+                            <div class="flex items-center space-x-3">
+                                <div class="w-8 h-8 bg-accent-100 rounded-full flex items-center justify-center">
+                                    <svg class="w-4 h-4 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M9.383 3.076A1 1 0 0110 4v12a1 1 0 01-1.707.707L4.586 13H2a1 1 0 01-1-1V8a1 1 0 011-1h2.586l3.707-3.707a1 1 0 011.09-.217zM15.657 6.343a1 1 0 011.414 0A9.972 9.972 0 0119 12a9.972 9.972 0 01-1.929 5.657 1 1 0 11-1.414-1.414A7.971 7.971 0 0017 12c0-2.21-.896-4.208-2.343-5.657a1 1 0 010-1.414zm-2.829 2.828a1 1 0 011.415 0A5.983 5.983 0 0115 12a5.983 5.983 0 01-.757 2.829 1 1 0 11-1.415-1.414A3.987 3.987 0 0013 12a3.987 3.987 0 00-.172-1.415 1 1 0 010-1.414z" clip-rule="evenodd"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <div class="font-semibold">Radio Métropole</div>
+                                    <div class="text-gray-600">Stages et collaborations</div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <div class="w-8 h-8 bg-accent-100 rounded-full flex items-center justify-center">
+                                    <svg class="w-4 h-4 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M2 6a2 2 0 012-2h6a2 2 0 012 2v6a2 2 0 01-2 2H4a2 2 0 01-2-2V6zM14.553 7.106A1 1 0 0014 8v4a1 1 0 00.553.894l2 1A1 1 0 0018 13V7a1 1 0 00-1.447-.894l-2 1z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <div class="font-semibold">Télé Métropole</div>
+                                    <div class="text-gray-600">Production de contenus</div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <div class="w-8 h-8 bg-accent-100 rounded-full flex items-center justify-center">
+                                    <svg class="w-4 h-4 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M2 5a2 2 0 012-2h8a2 2 0 012 2v10a2 2 0 002 2H4a2 2 0 01-2-2V5zm3 1h6v4H5V6zm6 6H5v2h6v-2z" clip-rule="evenodd"/>
+                                        <path d="M15 7h1a2 2 0 012 2v5.5a1.5 1.5 0 01-3 0V7z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <div class="font-semibold">Le Nouvelliste</div>
+                                    <div class="text-gray-600">Journalisme écrit</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-accent-50 rounded-xl p-6">
+                        <h3 class="text-lg font-crimson font-bold text-accent mb-4">Innovation Numérique</h3>
+                        <p class="text-sm text-gray-700 mb-3">
+                            Premier programme en Haïti à intégrer les réseaux sociaux, le podcasting et le marketing digital dans le cursus traditionnel.
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-white text-accent px-2 py-1 rounded text-xs">YouTube</span>
+                            <span class="bg-white text-accent px-2 py-1 rounded text-xs">TikTok</span>
+                            <span class="bg-white text-accent px-2 py-1 rounded text-xs">Instagram</span>
+                            <span class="bg-white text-accent px-2 py-1 rounded text-xs">Podcast</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Call to Action -->
+    <section class="bg-gradient-to-r from-primary to-primary-700 text-white py-16">
+        <div class="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl md:text-4xl font-playfair font-bold mb-6">
+                Prêt à Choisir Votre Parcours ?
+            </h2>
+            <p class="text-xl text-blue-100 mb-8 max-w-2xl mx-auto">
+                Explorez nos programmes en détail et découvrez celui qui correspond à vos aspirations professionnelles.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="admissions_center.html" class="btn-secondary text-lg px-8 py-4">Commencer Votre Candidature</a>
+                <a href="student_portal_dashboard.html" class="border-2 border-white text-white hover:bg-white hover:text-primary px-8 py-4 rounded-lg font-semibold transition-all duration-300">
+                    Accès Portail Étudiant
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <!-- Logo & Description -->
+                <div class="md:col-span-2">
+                    <div class="flex items-center mb-4">
+                        <svg class="h-10 w-10 text-primary" viewBox="0 0 40 40" fill="currentColor">
+                            <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="2" fill="none"/>
+                            <path d="M12 16h16M12 20h12M12 24h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <circle cx="20" cy="12" r="2" fill="currentColor"/>
+                        </svg>
+                        <div class="ml-3">
+                            <h3 class="text-xl font-crimson font-bold">FASCH</h3>
+                            <p class="text-sm text-gray-400">Faculté des Sciences Humaines</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 mb-4 max-w-md">
+                        Depuis 1975, FASCH forme les leaders de demain en sciences humaines, contribuant au développement intellectuel et social d'Haïti.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="javascript:void(0)" class="text-gray-400 hover:text-primary transition-colors">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-gray-400 hover:text-primary transition-colors">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-gray-400 hover:text-primary transition-colors">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-crimson font-bold mb-4">Liens Rapides</h4>
+                    <ul class="space-y-2">
+                        <li><a href="department_programs.html" class="text-gray-300 hover:text-primary transition-colors">Programmes</a></li>
+                        <li><a href="admissions_center.html" class="text-gray-300 hover:text-primary transition-colors">Admissions</a></li>
+                        <li><a href="research_publications_hub.html" class="text-gray-300 hover:text-primary transition-colors">Recherche</a></li>
+                        <li><a href="student_portal_dashboard.html" class="text-gray-300 hover:text-primary transition-colors">Portail Étudiant</a></li>
+                        <li><a href="faculty_workspace.html" class="text-gray-300 hover:text-primary transition-colors">Espace Faculté</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="text-lg font-crimson font-bold mb-4">Contact</h4>
+                    <div class="space-y-2 text-gray-300">
+                        <p>123 Rue de l'Université</p>
+                        <p>Port-au-Prince, Haïti</p>
+                        <p>+509 2222-3333</p>
+                        <p>info@fasch.edu.ht</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2025 FASCH - Faculté des Sciences Humaines. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+
+        // Department navigation and content switching
+        const departments = {
+            'psychology': {
+                image: 'https://images.unsplash.com/photo-1559757148-5c350d0d3c56?q=80&w=2940&auto=format&fit=crop',
+                fallback: 'https://images.pexels.com/photos/8923962/pexels-photo-8923962.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'
+            },
+            'sociology': {
+                image: 'https://images.unsplash.com/photo-1529156069898-49953e39b3ac?q=80&w=2832&auto=format&fit=crop',
+                fallback: 'https://images.pixabay.com/photo/2017/07/31/11/21/people-2557396_1280.jpg'
+            },
+            'social-work': {
+                image: 'https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?q=80&w=2940&auto=format&fit=crop',
+                fallback: 'https://images.pexels.com/photos/6646918/pexels-photo-6646918.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'
+            },
+            'communication': {
+                image: 'https://images.unsplash.com/photo-1553877522-43269d4ea984?q=80&w=2940&auto=format&fit=crop',
+                fallback: 'https://images.pixabay.com/photo/2016/02/01/00/56/news-1172463_1280.jpg'
+            }
+        };
+
+        function showDepartment(dept) {
+            // Update navigation buttons
+            document.querySelectorAll('.dept-nav-btn').forEach(btn => {
+                btn.classList.remove('active', 'bg-opacity-30');
+                btn.classList.add('bg-opacity-20');
+            });
+            event.target.closest('.dept-nav-btn').classList.add('active', 'bg-opacity-30');
+            event.target.closest('.dept-nav-btn').classList.remove('bg-opacity-20');
+
+            // Update hero background
+            const heroBg = document.getElementById('dept-hero-bg');
+            heroBg.src = departments[dept].image;
+            heroBg.onerror = function() {
+                this.src = departments[dept].fallback;
+                this.onerror = null;
+            };
+
+            // Show/hide content sections
+            document.querySelectorAll('.department-content').forEach(content => {
+                content.classList.add('hidden');
+            });
+            document.getElementById(dept + '-content').classList.remove('hidden');
+        }
+
+        // Course year toggle functionality
+        function toggleYear(year) {
+            const yearElement = document.querySelector(`[data-year="${year}"]`);
+            const content = yearElement.querySelector('.year-content');
+            const arrow = yearElement.querySelector('.year-arrow');
+            
+            if (content.classList.contains('hidden')) {
+                content.classList.remove('hidden');
+                arrow.style.transform = 'rotate(180deg)';
+            } else {
+                content.classList.add('hidden');
+                arrow.style.transform = 'rotate(0deg)';
+            }
+        }
+
+        // Initialize page
+        document.addEventListener('DOMContentLoaded', function() {
+            // Show psychology department by default
+            showDepartment('psychology');
+        });
+    </script>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>
